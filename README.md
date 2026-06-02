@@ -19,4 +19,6 @@ Cheat Sheet for the RoleModel Academy 2026 Cohort
 
 ## Misc
 
+## [Keyboard](./keyboard.md)
+
 ## [Github](./github.md)
